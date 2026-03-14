@@ -39,7 +39,7 @@ Note: Upon loading, the module immediately unlinks itself from /proc/modules. It
 * **Hide Files:** Prepend files or directories with `flipswitch` (e.g., `touch flipswitch_payload.bin`).
 * **Reveal Module (For Unloading):** `kill -65 1` This re-links the module to allow `rmmod flipswitch`.
 
-### Disclaimer
+## Disclaimer
 This codebase is developed strictly for educational purposes, ethical hacking, and authorized Red Team operations. The author is not responsible for misuse or deployment in unauthorized environments. Modifying kernel `.text` segments carries a high risk of kernel panics.
 
 
